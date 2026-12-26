@@ -5435,5 +5435,20 @@
     "description": "A WebGPU renderer for web developers adding animated clouds and lightning to a page background.",
     "license": "MIT",
     "added": "2026-12-24"
+  },
+  {
+    "name": "Selvedge",
+    "repo": "masondelan/selvedge",
+    "homepage": "https://selvedge.sh",
+    "category": "ai-coding-agents",
+    "description": "Local SQLite decision memory for coding agents: saves rationale, rejected approaches and revisit conditions for recall over MCP or CLI.",
+    "license": "MIT",
+    "links": [
+      {
+        "label": "docs",
+        "url": "https://github.com/masondelan/selvedge/blob/main/examples/decision-lab/README.md"
+      }
+    ],
+    "added": "2026-12-26"
   }
 ]
